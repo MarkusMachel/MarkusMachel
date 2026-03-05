@@ -1,13 +1,12 @@
 ### Hi there 👋
 
-I'm Markus, a Software Developer specializing in **.NET, C#, Rust, Python, SQL**, and modern cloud technologies.  
+I'm Markus, a Software Developer specializing in **.NET, C#, Python, SQL, Vue and React**, and modern cloud technologies.  
 I enjoy building fast, clean applications—from REST APIs to full-stack web apps.
 
 ---
 ### 🔧 Technologies & Tools
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
