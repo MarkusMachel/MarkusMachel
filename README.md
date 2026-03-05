@@ -3,6 +3,8 @@
 I'm Markus, a Software Developer specializing in **.NET, C#, Python, SQL, Vue and React**, and modern cloud technologies.  
 I enjoy building fast, clean applications—from REST APIs to full-stack web apps.
 
+I’m also interested in expanding my work into Elixir and Go development, particularly for building high-performance and scalable systems.
+
 ---
 ### 🔧 Technologies & Tools
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
